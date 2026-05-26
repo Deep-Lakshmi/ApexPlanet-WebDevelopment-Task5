@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DevHub Commerce Pro</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+
+<aside class="sidebar">
+<h2>DevHub Pro</h2>
+
+<ul>
+<li>Dashboard</li>
+<li>Products</li>
+<li>Tasks</li>
+<li>Notes</li>
+<li>Weather</li>
+</ul>
+
+<button onclick="toggleTheme()">Theme</button>
+</aside>
+
+<main>
+
+<header class="hero">
+<button id="menuBtn" onclick="toggleSidebar()">☰</button>
+<h1>Developer Commerce Dashboard</h1>
+<p>Manage products, tasks and productivity efficiently</p>
+</header>
+
+<section class="stats">
+
+<div class="stat-card">
+<h3>Products</h3>
+<p>24</p>
+</div>
+
+<div class="stat-card">
+<h3>Tasks</h3>
+<p id="taskCount">0</p>
+</div>
+
+<div class="stat-card">
+<h3>Cart</h3>
+<p id="cartCount">0</p>
+</div>
+
+<div class="stat-card">
+<h3>Weather</h3>
+<p id="weather">--</p>
+</div>
+
+</section>
+
+<section class="products-section">
+
+<h2>Product Store</h2>
+
+<input id="search" placeholder="Search products">
+
+<div id="products" class="products-grid"></div>
+
+</section>
+
+<section class="features">
+
+<h2>Platform Features</h2>
+
+<div class="products-grid">
+
+<div class="product">
+<h3>Secure Authentication</h3>
+<p>Modern secure access system.</p>
+</div>
+
+<div class="product">
+<h3>Cloud Sync</h3>
+<p>Real-time synced productivity data.</p>
+</div>
+
+<div class="product">
+<h3>Analytics Dashboard</h3>
+<p>Track progress with insights.</p>
+</div>
+
+<div class="product">
+<h3>Team Collaboration</h3>
+<p>Collaborate with project members.</p>
+</div>
+
+</div>
+
+</section>
+
+<section class="cards">
+
+<div class="card">
+<h3>Task Manager</h3>
+<input id="taskInput">
+<button onclick="addTask()">Add</button>
+<ul id="taskList"></ul>
+</div>
+
+<div class="card">
+<h3>Quick Notes</h3>
+<textarea id="noteInput"></textarea>
+<button onclick="saveNote()">Save</button>
+</div>
+
+</section>
+
+<section class="testimonials">
+
+<h2>User Reviews</h2>
+
+<div class="products-grid">
+
+<div class="product">
+<p>"Amazing dashboard for productivity."</p>
+<h4>- Alex</h4>
+</div>
+
+<div class="product">
+<p>"Modern UI and smooth experience."</p>
+<h4>- Sarah</h4>
+</div>
+
+<div class="product">
+<p>"Highly efficient and responsive."</p>
+<h4>- David</h4>
+</div>
+
+</div>
+
+</section>
+
+<section class="pricing">
+
+<h2>Pricing Plans</h2>
+
+<div class="products-grid">
+
+<div class="product">
+<h3>Basic</h3>
+<p>$19 / month</p>
+<button>Choose Plan</button>
+</div>
+
+<div class="product">
+<h3>Pro</h3>
+<p>$49 / month</p>
+<button>Choose Plan</button>
+</div>
+
+<div class="product">
+<h3>Enterprise</h3>
+<p>$99 / month</p>
+<button>Choose Plan</button>
+</div>
+
+</div>
+
+</section>
+
+<section class="faq">
+
+<h2>Frequently Asked Questions</h2>
+<br>
+<div class="card">
+<h3>Is DevHub secure?</h3>
+<p>Yes, enterprise-grade security ensures safe access.</p>
+</div>
+<br>
+<div class="card">
+<h3>Does it support cloud sync?</h3>
+<p>Yes, your data syncs in real time.</p>
+</div>
+<br>
+<div class="card">
+<h3>Is it mobile responsive?</h3>
+<p>Fully optimized for all devices.</p>
+</div>
+
+</section>
+
+<section class="team">
+
+<h2>Core Modules</h2>
+
+<div class="products-grid">
+
+<div class="product">
+<h3>Frontend Interface</h3>
+<p>Responsive and modern user experience design.</p>
+</div>
+
+<div class="product">
+<h3>Backend Logic</h3>
+<p>Efficient data management and processing system.</p>
+</div>
+
+<div class="product">
+<h3>UI/UX Experience</h3>
+<p>Clean design focused on usability and accessibility.</p>
+</div>
+
+</div>
+
+</section>
+
+<section class="newsletter card">
+
+<h2>Subscribe to Updates</h2>
+
+<input placeholder="Enter Email">
+<button>Subscribe</button>
+
+</section>
+
+<footer>
+<p>© 2026 DevHub Pro | Designed by Deep Lakshmi</p>
+</footer>
+</main>
+</div>
+
+
+
+<script src="script.js"></script>
+</body>
+</html>
