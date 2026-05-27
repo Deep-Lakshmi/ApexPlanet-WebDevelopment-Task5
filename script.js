@@ -94,3 +94,9 @@ getWeather();
 function toggleSidebar(){
 document.querySelector(".sidebar").classList.toggle("hideSidebar");
 }
+
+function toggleSidebar(){
+document
+.querySelector(".sidebar")
+.classList.toggle("hideSidebar");
+}
